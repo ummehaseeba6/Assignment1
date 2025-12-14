@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Assignment</title>
+</head>
+<style>
+body{
+    margin: 0px;
+    padding: 0px;
+    background-color: white;
+}
+#navbar{
+    display: flex;
+/* padding: (10px,0px,0px,20px); */
+align-items: center;
+justify-content: space-between;
+}
+.Header{ 
+
+    background-image: url(img.jpg.jpg);
+width: 100%;   
+ height: 900px;
+background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+
+}
+
+ #section {
+        width: 100%;
+        height: auto;
+        padding: 10px;
+
+    }
+
+    .footer {
+        width: 100%;
+        height: 400px;
+        opacity: 0.9;
+       justify-content: space-around;
+        display: flex;
+        gap: 5px;
+        background-color:rgb(14, 13, 13);
+        color: white;
+        font-size: 30px;
+    flex-direction: row;
+    padding-top: 20px;
+font-style: italic;
+    }
+.container{
+display: flex;
+align-items: center;
+padding: 20px;
+margin: 20px,0;
+background-color: white;
+border-radius: 10px;
+box-shadow: 0,4px,8px;
+gap: 20px;
+justify-content: space-between;
+}
+
+.text-align input[type="button"] {
+padding: 10px,20px;
+background-color: white;
+color: white;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+}
+.container-video{
+display: flex;
+align-items: center;
+gap: 20px;
+padding: 20px;
+background-color: white;
+border-radius: 10px;
+box-shadow: 0,4px,8px;
+}
+
+.container-video .text-align{
+    width: 50%;
+}
+.container-video .text-align h1{
+font-size: 28px;
+    margin-bottom: 10px;
+}
+.container-video .text-align{
+font-size: 16px;
+margin-bottom: 10px;
+}
+.menu ul{
+    display: flex;
+    gap: 30px;
+}
+.menu a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+.box-features{
+background-color: rgb(42, 114, 42);
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.picked1,.picked2,.picked3{
+    background-color: rgb(42, 109, 42);
+    padding: 10px;
+    border-radius: 5px;
+}
+.hero{
+    height: 100;
+background-repeat: no-repeat;
+background: center;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.features{
+     width: 500px;
+     display: flex;
+    margin-top: 80px;
+    margin-left: 450px; 
+    justify-content: space-evenly;
+}
+.inputfieldcolor{
+background-color: rgb(164, 122, 44);
+border-radius: 60px;
+padding: 20px;
+}
+.inputfield{
+background-color: white;
+border-radius: 60px;
+padding: 20px;
+}
+.hero-content{
+text-align: center;
+color: white;
+
+}
+.hero-content h1{
+
+    font-size: 30px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: black;
+
+}
+.hero-content p {
+font-size: 24px;
+margin-bottom: 20px;
+color: black;
+
+}
+.search-box{
+    width: fit-content;
+background: white;
+padding: 10px;
+border-radius: 40px;
+display: flex;
+gap: 10px;
+align-items: center;
+
+}
+.search-box input{
+background-color: white;
+padding: 10px 15px;
+border-radius: 30px;
+border: none;
+outline: none;
+font-size: 14px;
+}
+.search-icon{
+font-size: 20px;
+}
+.box {
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;
+    margin: auto;
+    margin-top: 80px;
+    
+    }
+
+    .box1,.box2,.box3 {
+
+        height: auto;
+       width: 33%;
+        font-size: 14px; 
+    }
+.box div{
+    background: white;
+padding: 10px;
+border-radius: 10px;
+text-align: center;
+}
+
+
+.cl {
+        width: 20%;
+        height: 100px;
+        margin-top: 25px;
+    }
+
+    ul {
+        font-size: 25px;
+        padding: 25px 80px 50px 80px;
+    }
+
+    li {
+        display: inline;
+        color: rgb(0, 0, 0);
+        text-transform: uppercase;
+        font-weight: bold;
+        font-size: 30px;
+        padding: 5px;
+        text-decoration: dashed;
+        text-decoration-color: burlywood;
+        text-decoration-line: overline;
+    }
+
+    a {
+        text-decoration: none;
+    }
+
+    .btn {
+        background-color: black;
+        color: white;
+        padding: 12PX;
+        border-radius: 25px;
+        font-size: 25px;
+    }
+.testimonial{
+    background-color: plum;
+    padding: 35px;
+}
+.pic{
+    display: inline-flex;
+    padding: 10px;
+    
+}
+.testimonial-img1{
+    border-radius: 100px;
+    height: 45px;
+}
+.testimonial-name{
+    padding-left: 2px;
+}
+.container{
+ display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 30px;
+    height: 600px;
+    width: 100%;
+    background-color: white;
+    margin-right: 0%;
+}
+.text{
+background-color: white;
+    text-align: left;
+    padding-top: 10px;
+    width: 50%;
+    padding-left: 50px;
+
+}
+.shadow1{
+background-color: white;
+   padding-top: 10px;
+width: 50%;
+padding-left: 30px;
+padding-right: 30px;
+}
+.container1{
+display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 30px;
+    height: 500px;
+    width: 100%;
+    background-color:white;
+}
+.shadow2{
+width: 50%;
+padding-left: 50px;
+}
+.text1{
+
+ text-align: left;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    padding-right: 30px;
+    padding-bottom: 60px;
+width: 50%;
+margin-top: 0%;
+
+}
+.features1{
+      width: 500px;
+     display: flex;
+    margin-top: 80px;
+    margin-left: 20px; 
+}
+.one{
+ width: 100%;
+    height: 200px;
+    background-color: white;
+    text-align: center;
+    font-size: 30px;
+    line-height: 30px;
+    padding-top: 30px;
+}
+.container-video{
+
+ width: 100%;
+justify-content: center;
+display: flex;
+flex-direction: column;
+padding: 20px;
+box-sizing: border-box;
+align-items: center;
+}
+.pix{
+     display: flex;
+        width: 100%;
+      justify-content: center;
+    height: auto;
+    margin-top: 20px;
+    gap: 2px;
+}
+.image1,.image2,.image3,.image4{
+    width: 25%;
+height: 350px;
+text-align: center;
+font-size: 20px;
+justify-content: center;
+align-items: center;
+}
+.under{
+     width: 500px;
+    margin-top: 50px;
+    margin-left: 25px; 
+}
+.guide{
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    width: 100%;
+    height: auto;
+    gap: 5px;
+    justify-content: center;
+    display: flex;
+}
+.guide1{
+      width: 25%;
+height: 350px;
+font-size: 14px;
+align-items: center;
+}
+
+.end{
+   text-align: left; 
+   margin-left: 0px;
+   background-color: beige ;
+}
+.nd{
+display: flex;
+width: 100%;
+height: 700px;
+margin: auto;
+ background-color: beige ;
+}
+.nd1,.nd2{
+width: 600px;
+gap: 70px;
+text-align: center;
+font-size: 20px;
+justify-content: center;
+align-items: center;
+ background-color: beige ;
+}
+.hold{
+text-align: center;
+width: 100%;
+background-color: rgb(202, 186, 186);
+font-family: Georgia, 'Times New Roman', Times, serif;
+height: 900pxpx;
+padding-top: 30px;
+}
+.find{
+   text-align: center;
+    width: 100%;
+    background-color: rgb(5, 107, 46);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    height: 300px;
+    padding-top: 50px;
+color: white;
+}
+.
+
+
+
+
+</style>
+   
+<body>
+        <div class="Header">
+    <div id="navbar">
+    <div class="logo">
+    <img src="img2.jpg" alt="logo" width="100" height="100">
+
+</div>
+<div class="menu">
+            <ul style="list-style-type: none;">
+<li><a href="div.html">Home</a></li>
+    <li><a href="index.html" target="_blank">About</a></li>
+  <li><a href="form.html">contact</a></li>
+    </ul>
+</div></div>
+<div class="hero-content">
+<h1>See the world like a local</h1>
+<p>Find a local guide consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p>
+<center>
+    <div class="search-box">
+    <span class="search-icon"></span>
+    <input type="text" placeholder="Destination">
+    <input type="text" placeholder="mm/dd/yyyy">
+    <input type="text" placeholder="Group size">
+</div>
+
+<div class="cl">
+<a href="form.html"> <button class="btn">Click Here</button></a>
+</div>
+</center>
+    </div></div>
+<div class="box-features">
+    <div class="picked1">
+        <h3>Hand Picked Guides</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p> </div>
+
+    <div class="Picked2">
+        <h3>24/7 Support</h3>
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p></div>
+    <div class="Picked3">
+        <h3>Private Tours</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+    </div>
+</div>
+<center> <h1>See the world like a local</h1><br>
+    <p>Lorem ipsum dolor sit consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p></center><br>
+
+<div class="features">
+                <input class="inputfieldcolor" type="button" value="All">
+                <input class="inputfield" type="button" value="popular">
+                <input class="inputfield" type="button" value="featured">
+                <input class="inputfield" type="button" value="trending">
+            </div>
+        </div>
+
+
+
+
+<div class="box">
+<div class="box1"> 
+<img src="pic3.jpg" alt="" width="300" height="290"> <br>
+<h3>Crete, Greece</h3> 
+<h5>3 Local guides</h5> 
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, <br> sed do eiusmod tempor incididunt.</p>
+</div>
+<div class="box2">
+<img src="pic4.jpg" alt="" width="300" height="290"> 
+<h3>Barcelona, Spain</h3> 
+<h5>54 Local guides</h5>
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, <br>sed do eiusmod tempor incididunt.</p>
+</div>
+<div class="box3">
+<img src="pic5.jpg" alt="" width="300px" height="290px"> 
+<h3>Machu Picchu, Peru</h3> 
+<h5>34 Local guides</h5> 
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit,<br> sed do eiusmod tempor incididunt.</p>
+</div>
+</div>
+<div class="box">
+<div class="box1"> 
+<img src="pic6.jpg" alt="" width="300" height="290"> <br>
+<h3>Doha, Quatar</h3> 
+<h5>1 Local guide</h5>
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, <br>sed do eiusmod tempor incididunt.</p>
+</div>
+<div class="box2">
+    <img src="pic7.jpg" alt="" width="300" height="290"> 
+<h3>Rhodes, Greece</h3> 
+<h5>6 Local guides</h5> 
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, <br>sed do eiusmod tempor incididunt.</p>
+</div>
+<div class="box3">
+<img src="pic8.jpg" alt="" width="300px" height="290px"> 
+<h3>New York, USA</h3> 
+<h5>132 Local guides</h5> 
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, <br>sed do eiusmod tempor incididunt.</p>
+</div> 
+</div>
+<div class="box">
+<div class="box1"> 
+<img src="pic9.jpg" alt="" width="300" height="290"> <br>
+<h3>Doha, Quatar</h3> 
+<h5>1 Local guide</h5> 
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, <br>sed do eiusmod tempor incididunt.</p>
+</div>
+<div class="box2">
+    <img src="pic10.jpg" alt="" width="300" height="290"> 
+<h3>Rhodes, Greece</h3> 
+<h5>6 Local guides</h5> 
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, <br>sed do eiusmod tempor incididunt.</p>
+</div>
+<div class="box3">
+<img src="pic11.jpg" alt="" width="300px" height="290px"> 
+<h3>New York, USA</h3> 
+<h5>132 Local guides</h5> 
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, <br>sed do eiusmod tempor incididunt.</p>
+</div> 
+</div>
+
+<div class="testimonial">
+        <h6>Costumer testimonal</h6>
+        <p>"We’ve used Traveler to lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.”</p>
+     <div class="pic">
+        <div class="testimonial-pic">
+<img src="https://aheioqhobo.cloudimg.io/v7/_playground-bucket-v2.teleporthq.io_/f8331802-c3e5-4e6f-94c3-21be26c95d5f/c36ff10d-6771-433b-8348-07eebb5f87e6?org_if_sml=1&force_format=original&h=200" alt="" class="testimonial-img1"> 
+        </div>
+<div class="testimonial-name"><h5>Michael McDonald</h5></div></div>
+</div>
+
+<div class="container">` 
+<div class="text">
+     <p style="font-size: 60px; font-family: 'Times New Roman', Times, serif; "> 
+
+ Excepteur sint </br>
+            occaecat cupidatat </br>
+            non proident</p> 
+             <p style="font-size: 17px; font-family: 'Times New Roman', Times, serif; line-height: 30px;"> Lorem ipsum dolor sit consectetur adipiscing elit, sed do eiusmod tempor incididunt.
+             </p>
+</div>
+<div class="shadow1">
+<img src="pic2.jpg" alt="" height="500px" width="600px">
+
+</div>
+</div>
+
+<div class="container1">
+<div class="shadow2">
+    <img src="pic1.jpg" alt="shadow pic"  height="450px" width="550px">
+</div>
+<div class="text1"> 
+    <p style="font-size: 55px; font-family: 'Times New Roman', Times, serif; line-height: 50px; text-align: left;" > Excepteur sint occaecat cupidatat non proident</p>
+     <p style="font-size: 17px; font-family: Arial, Helvetica, sans-serif;" >ipsum dolor sit consectetur adipiscing elit, sed do eiusmod tempor incididunt.
+<br>
+<br>
+Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque
+ laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</p>
+   
+<div class="features1">
+<input class="inputfieldcolor" type="button" value="Find A Local Guide">
+</div>
+ </div>
+</div> 
+
+    <div class="one">
+<h1>Spotlight destinations</h1>
+<p style="font-size: 20px; font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;">Lorem ipsum dolor sit consectetur adipiscing elit, sed do eiusmod </br>tempor incididunt.
+       </p>
+    </div>
+<div class="container-video">
+<video  controls src="/c:\Users\Hunain\Downloads\travel video.mp4" height="850px" width="1100px"><video>
+</div>
+<div class="one">
+Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium </br>
+doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore </br>
+veritatis et quasi architecto
+
+</div>
+
+<div class="pix">
+<div class="image1">
+<img src="tokyo.jpg" alt="" height="300px" width="250px">
+</div>
+<div class="image2">
+<img src="paris.jpg" alt="" height="300px" width="250px">
+</div>
+<div class="image3">
+<img src="Belgium.jpg" alt="" height="300px" width="250px">
+</div>
+<div class="image4">
+<img src="london.jpg" alt="" height="300px" width="250px">
+</div>
+</div>
+<center>
+<div class="under">
+     <input class="inputfieldcolor" type="button" value=" Find a Local Guide">
+</input>
+</div>
+  <div class="under1">
+<h1>Meet our guides</h1>
+<p>Lorem ipsum dolor sit consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p>
+</div>
+</div>
+</center>
+
+<div class="guide">
+<div class="guide1">
+<img src="TJ.JPG" alt=""  height="300px" width="250px">
+<h2>Miura Avaron</h2>
+<h6>Tokyo, Japan</h6>
+</div>
+<div class="guide1">
+<img src="PF.JPG" alt=""  height="300px" width="250px">
+<h2>Miura Avaron</h2>
+<h6>Paris, France</h6>
+</div>
+<div class="guide1">
+<img src="BB.JPG" alt=""  height="300px" width="250px">
+<h2>Miura Avaron</h2>
+<h6>Bruges, Belgium</h6>
+</div>
+<div class="guide1">
+<img src="LU.JPG" alt=""  height="300px" width="250px">
+<h2>Miura Avaron</h2>
+<h6>London, UK</h6>
+</div>
+</div>
+
+<div class="end">
+<p style="font-size: 50px;"> Excepteur sint occaecat </br>
+        cupidatat non proident</p>
+<p style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif 20px;">
+Lorem ipsum dolor sit consectetur adipiscing elit, sed do eiusmod tempor incididunt.
+</p>
+</div>
+<div class="nd">
+    <div class="nd1">
+<img src="nd1.webp" alt="" height="300px" width="500px">
+<p style="font-size: 40px; font-family: Georgia, 'Times New Roman', Times, serif;">Understand your customers</p>
+<p style="text-align: center; font-size: 15px;">
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod </br>
+tempor incididunt ut labore et dolore magna aliqua. Excepteur sint occaecat </br>
+cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est
+laborum
+</p>
+
+</div>
+<div class="nd2">
+<img src="nd2.webp" alt="" height="300px" width="500px">
+ <p style=" font-size: 40px; font-family: Georgia, 'Times New Roman', Times, serif; text-align: center;"> Understand your customers </p>
+<p style=" text-align: center; font-size: 15px; ">
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod </br>
+tempor incididunt ut labore et dolore magna aliqua. Excepteur sint occaecat </br>
+cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est
+laborum
+</p>
+</div>
+</div>
+<div class="nd">
+<div class="nd1">
+<img src="nd3.webp" alt="" height="300px" width="500px">
+ <p style=" font-size: 40px; font-family: Georgia, 'Times New Roman', Times, serif; text-align: center;"> Understand your customers </p>
+<p style=" text-align:center; font-size: 15px;">
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod </br>
+tempor incididunt ut labore et dolore magna aliqua. Excepteur sint occaecat </br>
+cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est
+laborum
+</p>
+    </div>
+<div class="nd2">
+    <img src="nd4.webp" alt=""  height="300px" width="500px">
+     <p style=" font-size: 40px; font-family: Georgia, 'Times New Roman', Times, serif; text-align: center;"> Understand your customers </p>
+<p style=" text-align:center; font-size: 15px;">
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod </br>
+tempor incididunt ut labore et dolore magna aliqua. Excepteur sint occaecat </br>
+cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est
+laborum
+</p>
+    </div>
+</div>
+</div>
+<div class="hold">
+    <p style=" font-size: 40px;"> Frequently asked questions </p>
+
+Lorem ipsum dolor sit consectetur adipiscing elit, sed do eiusmod 
+<br>tempor incididunt.
+<hr>
+<h2>Lorem ipsum dolor sit ametetur elit?</h2> <br>
+<p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium <br> doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore <br> veritatis et quasi architecto beatae vitae dicta sunt explicabo.</p> <hr>
+<h2>Excepteur sint occaecat cupidatat non sunt in culpa qui officia deserunt mollit anim id est laborum?</h2> <br>
+<p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium <br> doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore <br> veritatis et quasi architecto beatae vitae dicta sunt explicabo</p>
+<h2>Incididunt ut labore et dolore?</h2> <hr>
+<h2>Tempor incididunt ut labore et dolore magna aliquat enim ad minim?</h2> <br>
+<p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium <br> doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore <br> veritatis et quasi architecto beatae vitae dicta sunt explicabo.</p> <hr>
+<h2>Lorem ipsum dolor sit ametetur elit?</h2> <br>
+<p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium <br> doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore <br> veritatis et quasi architecto beatae vitae dicta sunt explicabo.</p> <hr>
+</div>
+<center>
+<div class="find">
+<h1>Find A Local Guide</h1>
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et <br>
+ dolore magna aliqua. Ut enim ad minim veniam.
+</br>
+</br>
+<div class="guide">
+    <input class="inputfieldcolor" type="button" value=" Find a Local Guide">
+</input>
+</center>
+</div>
+</div>
+<div class="footer">
+<img src="img2.jpg" alt="" width="100" height="100">
+
+ <p style="text-align: left;" >
+         <a href="#"> find a guide </a> </br>
+         <a href="#"> how it works </a> <br>
+              <a href="#">Cancelation policy</a> <br>
+            <a href="#">Visit a city</a> <br>
+         </p>
+       <p style="text-align: right;" >
+
+        <a href="#"> about us </a> </br>
+         <a href="#"> find a tour  </a> <br>
+           <a href="#">Visit a country</a><br>
+         <a href="#">Affiliate</a><br>
+       </p>
+
+       <p style="text-align: left;">
+         <a href="#"> local guide </a> </br>
+         <a href="#"> blog </a> <br>
+<a href="#">faq</a>
+         <a href="#">partners</a>
+    </p>
+       
+</div>
+
+</body>
+</html>
